@@ -1,0 +1,14 @@
+# Environment variables
+.env
+
+# Local storage and test results
+results.json
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE configurations
+.vscode/
+.idea/

@@ -1,0 +1,6 @@
+google-antigravity
+python-dotenv
+requests
+google-genai
+rich
+anthropic
