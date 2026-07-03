@@ -2,6 +2,8 @@
 
 An intelligent custom search engine helper for designers, leveraging Claude/Gemini, Dribbble, and Google Antigravity. It translates natural language design requests into structured search queries, retrieves shots, ranks them by relevance, and displays them beautifully in the terminal.
 
+![Rich CLI Output](rich_cli.png)
+
 ## Features
 
 - **Query Understanding:** Translates conversational query statements into structured UI/UX tags and styles.
